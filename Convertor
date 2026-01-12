@@ -1,0 +1,40 @@
+"""
+Programa: Conversor de Temperatura
+Descripción:
+Este programa convierte una temperatura ingresada en grados Celsius
+a grados Fahrenheit. Utiliza diferentes tipos de datos y sigue las
+convenciones de nomenclatura en Python.
+"""
+
+def convert_celsius_to_fahrenheit(celsius_temperature):
+    """
+    Convierte grados Celsius a Fahrenheit.
+    Fórmula: (C * 9/5) + 32
+    """
+    fahrenheit_temperature = (celsius_temperature * 9 / 5) + 32
+    return fahrenheit_temperature
+
+
+# Variable booleana para controlar la repetición del programa
+continue_program = True
+
+while continue_program:
+    # Solicitar al usuario una temperatura en Celsius
+    user_input = input("Ingresa la temperatura en grados Celsius: ")
+
+    # Convertir el valor ingresado a float
+    celsius_value = float(user_input)
+
+    # Llamar a la función de conversión
+    result_fahrenheit = convert_celsius_to_fahrenheit(celsius_value)
+
+    # Mostrar el resultado
+    print("La temperatura en Fahrenheit es:", result_fahrenheit)
+
+    # Preguntar al usuario si desea continuar
+    user_choice = input("¿Deseas convertir otra temperatura? (si/no): ").lower()
+
+    if user_choice != "si":
+        continue_program = False
+
+print("Programa finalizado. ¡Gracias por usar el conversor!")
